@@ -1,5 +1,3 @@
-Welcome to the spaghetti wiki!
-
 ## Error Handling
 
 Spaghetti uses boxing to handle and propagate errors. 
