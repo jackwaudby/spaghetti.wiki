@@ -8,7 +8,7 @@
 * `workload`: **string**. Possible values are: `tatp` and `tpcc`.
 * `protocol`: **string**. Possible values are: `2pl` and `sgt`.
 
-### TPCC specific
+### TPCC
 * `warehouses`: **int**. Number of warehouses.
 * `districts`: **int**. Number of districts per warehouse.
 * `customers`: **int**. Number of customers per district. 
