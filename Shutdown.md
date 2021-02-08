@@ -1,5 +1,3 @@
-# Shutdown paths 
-
 `spaghetti` has 3 termination scenarios: 
 1. Normal shutdown, the requested number of transactions are generated.
 2. Client terminates mid-execution. 
