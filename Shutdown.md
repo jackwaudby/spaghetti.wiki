@@ -15,16 +15,22 @@ Termination:
 
 ### Write Handler
 Functionality: accepts `Message`s from the `Producer` and write them to the TCP stream.
+
 Termination:
 1. (and 2.) Producer sends a `CloseConnection` message. The task is then dropped. 
 3. The TCP stream is closed and the channel from the producer is closed. The task is then dropped. 
 
 ### Read Handler
 Functionality: parses `Message`s from the TCP stream and sends them the `Consumer`.
+
 Termination:
 1. (2. and 3.) a `ConnectionClosed` message is received and the task dropped. 
 
 ### Consumer 
 Functionality: logs transaction results. 
+
 Termination:
 1. (2. and 3.) a `ConnectionClosed` message is received and the task dropped. The main thread waits on the completion of this task. 
+
+## Server
+TODO
