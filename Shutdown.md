@@ -1,7 +1,7 @@
 `spaghetti` has 3 termination scenarios: 
 1. Normal shutdown, the requested number of transactions are generated.
 2. Client terminates mid-execution. 
-3. Server terminates mid-execution. 
+3. Server terminates mid-execution. It is possible messages are dropped in this event.
 
 ## Client 
 The client is separated into 4 tasks. 
