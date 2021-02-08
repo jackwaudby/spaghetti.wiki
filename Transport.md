@@ -1,6 +1,32 @@
-# Transport Layer 
-Spaghetti's transport layer is implemented using the `tokio` async I/O crate.
-A client connects to a server via TCP and splits the socket into a read and write streams each managed by seperate tasks. 
-A parameter generator sends transactions to the write task which handles serialization. 
-Note, the write TCP handle is wrapped with a `BufWriter` buffer. 
-The read handle is wrapped with a custom buffer and sends responses to a response handler tasks which deserializes and logs responses. 
+# Shutdown paths 
+
+`spaghetti` has 3 termination scenarios: 
+1. Normal shutdown, the requested number of transactions are generated.
+2. Client terminates mid-execution. 
+3. Server terminates mid-execution. 
+
+## Client 
+The client is separated into 4 tasks. 
+
+### Producer 
+Functionality: generate transaction parameters for a given workload and send them to the write handler. 
+Termination:
+1. After `N` transactions have been sent to the write handler a close connection message is sent. This task is then dropped. 
+2. Whilst generating transactions the producer listening for client shutdown. If received from the main thread, a close connection message is sent. This task is then dropped. 
+3. If the server is terminated mid-execution the write handler closes the channel from the producer preventing further transactions to be generated. This task is then dropped.
+
+### Write Handler
+Functionality: accepts `Message`s from the `Producer` and write them to the TCP stream.
+Termination:
+1. (and 2.) Producer sends a `CloseConnection` message. The task is then dropped. 
+3. The TCP stream is closed and the channel from the producer is closed. The task is then dropped. 
+
+### Read Handler
+Functionality: parses `Message`s from the TCP stream and sends them the `Consumer`.
+Termination:
+1. (2. and 3.) a `ConnectionClosed` message is received and the task dropped. 
+
+### Consumer 
+Functionality: logs transaction results. 
+Termination:
+1. (2. and 3.) a `ConnectionClosed` message is received and the task dropped. The main thread waits on the completion of this task. 
