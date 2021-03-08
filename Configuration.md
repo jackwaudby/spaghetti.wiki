@@ -31,5 +31,13 @@ Each workload then has a number of workload-specific parameters that must be set
 * `workload`: **string**. Possible values are: `tatp` and `tpcc`.
 * `warmup`: **int**. Number of transactions to discard during the warmup phase.
 
+Each workload then has a number of workload-specific parameters that must be set.
 
+### TPCC
+* `warehouses`: **int**. Number of warehouses.
+* `districts`: **int**. Number of districts per warehouse.
+* `customers`: **int**. Number of customers per district. 
+* `max_items`: **int**. Max number of items.
 
+### TATP
+* `subscribers`: **int**. Number of subscribers.
