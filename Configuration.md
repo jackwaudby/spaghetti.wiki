@@ -19,3 +19,17 @@ Each workload then has a number of workload-specific parameters that must be set
 
 ### TATP
 * `subscribers`: **int**. Number of subscribers.
+
+## `Server.toml`
+* `address`: **string**. The server address.
+* `port`: **int**. The server port.
+* `log`: **string**. Possible values are: `info` and `debug`.
+* `timeout`: **int**. Duration the server waits idle for connections before shutting down.
+* `mpsc_size`: **int**. Capacity of mpsc channels used to link tokio tasks.
+* `protocol`: **string**. Possible values are: `2pl`, `sgt`, and `hit`.
+* `workers`: **int**. Number of workers in the thread pool; `2pl` and `hit` only.
+* `workload`: **string**. Possible values are: `tatp` and `tpcc`.
+* `warmup`: **int**. Number of transactions to discard during the warmup phase.
+
+
+
