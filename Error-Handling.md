@@ -1,20 +1,21 @@
 ## Error Handling
 
 Spaghetti uses boxing to handle and propagate errors. 
-There is a general `SpaghettiError` covering most error cases to which errors arising in external crates are cast to. 
-Note, there is a `ParseError` error solely for errors resulting from spaghetti's network protocol.
+There are two errors: `FatalError` and `NonFatalError`.
+`FatalError` causes the program to terminate. 
+`NonFatalError` causes a transaction to abort.
 
 ### Adding a new `Error` type
 
 Option 1:
-* Add variant to `SpaghettiError` enum in `common/error.rs`.
+* Add variant to `FatalError` or `NonFatalError` enum in `common/error.rs`.
 * Add variant to `impl Display`.
 
 Option 2 (see `ParseError` in `common/frame.rs`): 
 * Define struct and kind enum. 
 * `impl std::fmt::Display for NewError`.
 * `impl std::error::Error for NewError`.
-* `impl From<NewError> for SpaghettiError`.
+* `impl From<NewError> for NonFatalError/FatalError`.
 
 ### Converting `AnotherCratesError` to `SpaghettiError`
 * Add variant to kind enum `AnotherCrate(AnotherCratesError)`.
