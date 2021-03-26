@@ -1,0 +1,4 @@
+To implement `<new-protocol>`: 
+* Place files in `src/server/scheduler/`
+* Implement the `Scheduler` trait.
+* Implement error logic in `scheduler/new-protocol/error.rs`
