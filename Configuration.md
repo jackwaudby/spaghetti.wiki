@@ -33,14 +33,14 @@ In each file there is a number of workload-specific parameters that must be set.
 * `subscribers`: **int**. Number of subscribers.
 
 ### SmallBank
-* `accounts`: **int**. Number of accounts in the `Accounts` table.
-* `balance_mix`: **bool**.  Set `true` if wanting to use the mix with 60% balance transactions.
-* `hotspot_use_fixed_size`: **bool**. Set `true` to use fixed size hotspot, `false` calculates hotspot using `hotspot_percentage`.
-* `hotspot_percentage`: **float**. Percentage of accounts to use in hotspot.
-* `hotspot_fixed_size`: **int**. Fixed size hotspot. 
-* `min_balance`: **int**. Min balance of an account.
-* `max_balance`: **int**. Max balance of an account.
-* `send_payment_amount`: **float**. Amount sent between accounts. 
-* `deposit_checking_amount`: **float**.  Amount deposited in the checking account. 
-* `transact_savings_amount`: **float**. Amount deposited in the savings account. 
-* `write_check_amount`: **float**. Value of check. 
+* `accounts`: **int**. Number of accounts in the `Accounts` table. Default: `18000`.
+* `balance_mix`: **bool**.  Set `true` if wanting to use the mix with 60% balance transactions. Default: `false`.
+* `hotspot_use_fixed_size`: **bool**. Set `true` to use fixed size hotspot, `false` calculates hotspot using `hotspot_percentage`. Default: `false`.
+* `hotspot_percentage`: **float**. Percentage of accounts to use in hotspot. Default: `0.25`.
+* `hotspot_fixed_size`: **int**. Fixed size hotspot. Default: `100`.
+* `min_balance`: **int**. Min balance of an account. Default: `10000`.
+* `max_balance`: **int**. Max balance of an account. Default: `50000`.
+* `send_payment_amount`: **float**. Amount sent between accounts. Default: `5.0`. 
+* `deposit_checking_amount`: **float**.  Amount deposited in the checking account. Default: `1.3`. 
+* `transact_savings_amount`: **float**. Amount deposited in the savings account. Default: `20.20`. 
+* `write_check_amount`: **float**. Value of check. Default: `5.0`.
