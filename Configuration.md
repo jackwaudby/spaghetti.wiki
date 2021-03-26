@@ -1,5 +1,5 @@
 In `spaghetti`, a client's configuration is set in `Client.toml` and a server's configuration is set in `Server.toml`.
-There are test configuration files for each concurrency control protocol set in `Test-<protocol>.toml`. 
+There are test configuration files for each concurrency control protocol set in `Test-<protocol>.toml` and for each workload in `Test-<workload>.toml` 
 
 ## `Client.toml`
 * `address`: **string**. The server address.
