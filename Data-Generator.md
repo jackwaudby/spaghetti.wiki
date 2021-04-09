@@ -5,7 +5,7 @@
 | 1            |  100000     | 19.3s| 34M    |
 | 2            |  200000     | 37.5s| 67M    |
 | 5            |  500000     | 97.3s| 166M   |
-| 10           |  1000000    | ||
+| 10           |  1000000    | 199s | 345M   |
 | 20           |  2000000    | ||
 | 50           |  5000000    | ||
 
@@ -17,4 +17,7 @@ A TATP with population size of 1,000,000 gives the following table cardinalities
    
 
 ## SmallBank 
+| Scale Factor | Accounts    | Time | Weight |
+| ------------ | ------------|------|--------|
+| 1            |  18000      |      |        |
 
