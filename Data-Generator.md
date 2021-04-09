@@ -6,7 +6,7 @@
 | 2            |  200000     | 37.5s| 67M    |
 | 5            |  500000     | 97.3s| 166M   |
 | 10           |  1000000    | 199s | 345M   |
-| 20           |  2000000    | ||
+| 20           |  2000000    | 406s | 688M   |
 | 50           |  5000000    | ||
 
 A TATP with population size of 1,000,000 gives the following table cardinalities for the benchmark:
