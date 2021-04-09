@@ -19,7 +19,10 @@ A TATP with population size of 1,000,000 gives the following table cardinalities
 ## SmallBank 
 | Scale Factor | Accounts    | Time | Weight |
 | ------------ | ------------|------|--------|
-| 1            |  18000      |      |        |
+| 1            |  18000      |  <1s |    <1M |
+| 10           |  180000     |  <1s |    8M  |
+| 100          |  1800000    |  8s  |    86M |
+
 
 A SmallBank with population size of 18,000 gives the following table cardinalities for the benchmark:
 + `Accounts` = 18,000 rows
