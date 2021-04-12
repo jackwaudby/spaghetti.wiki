@@ -3,3 +3,4 @@ To implement `<new-protocol>`:
 * Implement the `Scheduler` trait.
 * Implement error logic in `scheduler/new-protocol/error.rs`
 * Implement metrics in `src/common/statistics.rs`
+* Add to `pool.rs`
