@@ -6,5 +6,8 @@ They must have:
 - `keys.rs`: contains primary keys of tables.
 
 Schema is stored in `./schema`.
+
+Add workload breakdown in `src/common/statistics.rs`
+
 Additionally, in order to generate csv files in `src/datagen` a `<workload-name>.rs` must be implemented.
 This generates records that are then serialised when `bin/datagen.rs` in run.
