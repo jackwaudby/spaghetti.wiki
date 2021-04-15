@@ -5,5 +5,6 @@ They must have:
 - `procedure.rs`: contains workload's stored procedures.
 - `keys.rs`: contains primary keys of tables.
 
+Schema is stored in `./schema`.
 Additionally, in order to generate csv files in `src/datagen` a `<workload-name>.rs` must be implemented.
 This generates records that are then serialised when `bin/datagen.rs` in run.
