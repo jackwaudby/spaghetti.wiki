@@ -13,7 +13,7 @@ To experimentally verify the correctness of the implementations the [LDCB ACID T
 |   OTV   |:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|
 |   FR    |:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|
 |   LU    |:x:               |:x:               |:heavy_check_mark:|:x:               |
-|   WS    |                  |                  |                  |                  |
+|   WS    |:x:               |:x:               |:x:               |:x:               |
 
 ### Comments
 * `G1b` cannot be implemented as `spaghetti` does not support multiple writes to the same object within a transaction. 
