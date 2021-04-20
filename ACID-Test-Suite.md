@@ -2,14 +2,17 @@ To experimentally verify the correctness of the implementations the LDCB ACID Te
 
 | Anomaly | SGT              | HIT              | 2PL              | OPT-HIT          |
 |---------|------------------|------------------|------------------|------------------| 
-|   G0    |                  |                  |                  |                  |
-|   G1a   |:white_check_mark:|:white_check_mark:|:white_check_mark:|:white_check_mark:|  
-|   G1b   |                  |                  |                  |                  |
-|   G1c   |:x:               |:white_check_mark:|:x:               |:white_check_mark:|
-|   IMP   |:x:               |:white_check_mark:|:white_check_mark:|:x:               |
-|   PMP   |                  |                  |                  |                  |
-|   OTV   |                  |                  |                  |                  |
+|   G0    |:x:               |:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|
+|   G1a   |:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|  
+|   G1b   |:large_orange_diamond:|:large_orange_diamond:|:large_orange_diamond:|:large_orange_diamond:|
+|   G1c   |:x:               |:heavy_check_mark:|:x:               |:heavy_check_mark:|
+|   IMP   |:x:               |:heavy_check_mark:|:heavy_check_mark:|:x:               |
+|   PMP   |:large_orange_diamond:|:large_orange_diamond:|:large_orange_diamond:|:large_orange_diamond:|
+|   OTV   |:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|
 |   FR    |                  |                  |                  |                  |
-|   LU    |:x:               |:x:               |:white_check_mark:|:x:               |
+|   LU    |:x:               |:x:               |:heavy_check_mark:|:x:               |
 |   WS    |                  |                  |                  |                  |
 
+### Comments
+* `G1b` cannot be implemented as `spaghetti` does not support multiple writes to the same object within a transaction. 
+* `PMP` cannot be implemented as `spaghetti` does not support predicate-based operations.
