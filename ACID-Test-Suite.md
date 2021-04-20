@@ -1,4 +1,4 @@
-To experimentally verify the correctness of the implementations the LDCB ACID Test Suite was used. 
+To experimentally verify the correctness of the implementations the [LDCB ACID Test Suite](http://mit.bme.hu/~szarnyas/ldbc/ldbc-acid-tpctc2020-camera-ready.pdf) was used. 
 
 | Anomaly | SGT              | HIT              | 2PL              | OPT-HIT          |
 |---------|------------------|------------------|------------------|------------------| 
