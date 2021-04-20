@@ -22,6 +22,7 @@ To experimentally verify the correctness of the implementations the [LDCB ACID T
 ## Implementing a test 
 1. Make schema changes in `schema/acid_schema.txt` (optional)
 2. Make changes to datagen in `src/datagen/acid.rs` (optional)
+2. Make changes to loader in `src/workloads/acid/loader.rs` (optional)
 3. Add transaction profiles and generator to `src/workloads/acid/paramgen.rs`
 4. Add transaction procedures to `src/workloads/acid/procedures.rs`
 5. Register transaction procedures in `src/embedded/manager.rs`
