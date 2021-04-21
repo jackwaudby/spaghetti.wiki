@@ -4,11 +4,11 @@ To experimentally verify the correctness of the implementations the [LDCB ACID T
 
 | Anomaly | SGT              | HIT              | 2PL              | OPT-HIT          |
 |---------|------------------|------------------|------------------|------------------| 
-|   G0    |:x:               |:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|
+|   G0    |:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|
 |   G1a   |:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|  
 |   G1b   |:large_orange_diamond:|:large_orange_diamond:|:large_orange_diamond:|:large_orange_diamond:|
-|   G1c   |:x:               |:heavy_check_mark:|:x:               |:heavy_check_mark:|
-|   IMP   |:x:               |:heavy_check_mark:|:heavy_check_mark:|:x:               |
+|   G1c   |:heavy_check_mark:|:heavy_check_mark:|:x:               |:heavy_check_mark:|
+|   IMP   |:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:x:               |
 |   PMP   |:large_orange_diamond:|:large_orange_diamond:|:large_orange_diamond:|:large_orange_diamond:|
 |   OTV   |:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|
 |   FR    |:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|
