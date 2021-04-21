@@ -18,6 +18,7 @@ To experimentally verify the correctness of the implementations the [LDCB ACID T
 ### Comments
 * `G1b` cannot be implemented as `spaghetti` does not support multiple writes to the same object within a transaction. 
 * `PMP` cannot be implemented as `spaghetti` does not support predicate-based operations.
+* `LU` for `sgt` has an off-by-1 error.
 
 ## Implementing a test 
 1. Make schema changes in `schema/acid_schema.txt` (optional)
