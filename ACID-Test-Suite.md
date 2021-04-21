@@ -4,7 +4,7 @@ To experimentally verify the correctness of the implementations the [LDCB ACID T
 
 | Anomaly | SGT              | HIT              | 2PL              | OPT-HIT          |
 |---------|------------------|------------------|------------------|------------------| 
-|   G0    |:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|
+|   G0    |:heavy_check_mark:|:heavy_check_mark:|:x:               |:heavy_check_mark:|
 |   G1a   |:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|  
 |   G1b   |:large_orange_diamond:|:large_orange_diamond:|:large_orange_diamond:|:large_orange_diamond:|
 |   G1c   |:heavy_check_mark:|:heavy_check_mark:|:x:               |:heavy_check_mark:|
