@@ -7,7 +7,7 @@ To experimentally verify the correctness of the implementations the [LDCB ACID T
 |   G0    |:heavy_check_mark:|:heavy_check_mark:|:x:               |:heavy_check_mark:|
 |   G1a   |:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|  
 |   G1b   |:large_orange_diamond:|:large_orange_diamond:|:large_orange_diamond:|:large_orange_diamond:|
-|   G1c   |:heavy_check_mark:|:heavy_check_mark:|:x:               |:heavy_check_mark:|
+|   G1c   |:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|
 |   IMP   |:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:x:               |
 |   PMP   |:large_orange_diamond:|:large_orange_diamond:|:large_orange_diamond:|:large_orange_diamond:|
 |   OTV   |:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|
